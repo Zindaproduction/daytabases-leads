@@ -8,12 +8,6 @@ A Claude plugin for finding business leads anywhere in the world. It connects Cl
 | `compare-markets` | Compares how many businesses there are across countries, states or cities |
 | `enrich-my-list` | Checks a list you already have and shows which phone numbers, emails, websites and other details can be added |
 
-## Install in Claude Code
-
-```
-/plugin install daytabases-leads --marketplace Zindaproduction/daytabases-leads
-```
-
 ## Try it
 
 - "How many dentists in Texas have a phone number, and what would 1,000 cost?"
@@ -26,7 +20,7 @@ Counts, prices, samples and list checks need no account. Creating an order, usin
 
 ## What this plugin sends and fetches
 
-The plugin contains instructions and one connection. It has no scripts, hooks or background processes, and it stores nothing on your computer.
+The plugin contains instructions and one connection. It runs nothing on your computer and stores nothing there.
 
 It connects to one server, `https://daytabases.com/mcp`, and only when Claude uses one of its tools.
 
