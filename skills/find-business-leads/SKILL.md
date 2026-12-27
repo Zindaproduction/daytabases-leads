@@ -17,10 +17,10 @@ Uses the Daytabases tools: `find_countries`, `find_business_types`, `find_areas`
 
 ## Ordering
 
-- Only call `create_order` when the user says they want to buy. No account is needed: it returns a payment link. Give the user the link, the price and what happens next: they pay by card on daytabases.com, then choose a password there to open their file.
-- State the number of records, the filters and the total before creating the order. The user pays on daytabases.com; nothing is charged in the chat.
-- Only use `download_with_credits` after the user confirms they want to spend their free records or credits.
-- After they say they have paid, call `get_order` and give them the download link.
+- Only call `create_order` when the user says they want to buy. No account is needed. Give the user the payment page it returns, the price and what happens next: they pay by card on the Daytabases website, then choose a password there to open their file.
+- State the number of records, the filters and the total before creating the order. The user pays on the Daytabases website; nothing is charged in the chat.
+- Only spend the user's free records or credits after they confirm they want to.
+- After they say they have paid, call `get_order` and give them their file.
 
 ## Accuracy
 
