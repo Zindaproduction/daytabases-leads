@@ -1,0 +1,14 @@
+{
+  "name": "daytabases",
+  "owner": {
+    "name": "Daytabases",
+    "url": "https://daytabases.com"
+  },
+  "plugins": [
+    {
+      "name": "daytabases-leads",
+      "source": "./",
+      "description": "Find business leads in over 200 countries: count and price prospect lists by business type and place, compare markets, and check which phone numbers, emails and other details can be added to a list you already have."
+    }
+  ]
+}
