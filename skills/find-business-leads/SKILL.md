@@ -17,7 +17,7 @@ Uses the Daytabases tools: `find_countries`, `find_business_types`, `find_areas`
 
 ## Ordering
 
-- Only call `create_order` when the user says they want to buy. It needs a free Daytabases account, and Claude will ask them to sign in.
+- Only call `create_order` when the user says they want to buy. No account is needed: it returns a payment link. Give the user the link, the price and what happens next: they pay by card on daytabases.com, then choose a password there to open their file.
 - State the number of records, the filters and the total before creating the order. The user pays on daytabases.com; nothing is charged in the chat.
 - Only use `download_with_credits` after the user confirms they want to spend their free records or credits.
 - After they say they have paid, call `get_order` and give them the download link.
