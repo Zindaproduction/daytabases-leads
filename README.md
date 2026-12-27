@@ -35,6 +35,12 @@ It connects to one server, `https://daytabases.com/mcp`, and only when Claude us
 
 Lists sent for checking are used to match your businesses and to show you the result page. See the [privacy notice](https://daytabases.com/privacy.php) and [terms](https://daytabases.com/terms.php).
 
+## Data sources, legal basis and opt-out
+
+Records come from public business registers, open map and listing data, businesses' own websites and public social pages, and data partners who collected them lawfully. Some records include personal data, such as a decision maker's name or a named work email. Our legal basis is legitimate interests for B2B marketing.
+
+Anyone listed can be removed or object by using the form on our [privacy page](https://daytabases.com/privacy.php) or by emailing support@daytabases.com. We suppress them from all future files, normally within 2 working days.
+
 ## Using the data
 
 Phone numbers and emails are supplied only where the country's law allows them for business marketing. Every order comes with a 12-month licence for your own marketing. You are responsible for following the marketing rules of the countries you contact, including do-not-call lists and opt-outs.
