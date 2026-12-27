@@ -16,7 +16,7 @@ Ask in plain English for business leads anywhere in the world. The answers come 
 
 ## Accounts and payment
 
-Counts, prices, samples and list checks need no account. Creating an order, using free records and opening your files need a free Daytabases account, and Claude asks you to sign in when that is needed. Payment is by card on daytabases.com. Nothing is charged inside Claude.
+Counts, prices, samples, list checks and ordering need no account. To buy, Claude gives you a link to pay by card on daytabases.com, and you choose a password there afterwards to open your file. Claude asks you to sign in only when you want to use free records or credits, see past orders or fetch files in the chat. Nothing is charged inside Claude.
 
 ## What is shared with Daytabases
 
